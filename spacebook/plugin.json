@@ -1,0 +1,16 @@
+{
+  "id": "com.github.mohamadzanganeh.spacebook",
+  "name": "SpaceBook",
+  "description": "Room and studio booking for Mattermost",
+  "version": "0.1.0",
+  "min_server_version": "10.11.0",
+  "server": {
+    "executables": {
+      "linux-amd64": "server/dist/plugin-linux-amd64",
+      "linux-arm64": "server/dist/plugin-linux-arm64",
+      "darwin-arm64": "server/dist/plugin-darwin-arm64"
+    }
+  },
+  "webapp": { "bundle_path": "webapp/main.js" },
+  "icon_path": "assets/spacebook.svg"
+}

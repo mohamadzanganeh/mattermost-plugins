@@ -1,0 +1,7 @@
+{
+  "name": "spacebook-mattermost-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "build:webapp": "esbuild webapp/entry.js --bundle --minify --format=iife --loader:.css=text --loader:.ttf=dataurl --loader:.svg=dataurl --outfile=webapp/main.js" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

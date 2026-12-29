@@ -1,0 +1,9 @@
+**/build/
+**/node_modules/
+**/server/dist/
+**/webapp/main.js
+**/webapp/main.css
+.DS_Store
+.idea/
+.vscode/
+*.swp

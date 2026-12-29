@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="SpaceBook">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="10" x2="116" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#173b56"/><stop offset="1" stop-color="#0c2236"/></linearGradient>
+    <linearGradient id="accent" x1="36" y1="35" x2="91" y2="96" gradientUnits="userSpaceOnUse"><stop stop-color="#50c4ad"/><stop offset="1" stop-color="#208477"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="34" fill="url(#bg)"/>
+  <rect x="26" y="28" width="76" height="72" rx="14" fill="#f7fbfa"/>
+  <path d="M26 42a14 14 0 0 1 14-14h48a14 14 0 0 1 14 14v9H26z" fill="url(#accent)"/>
+  <path d="M45 22v17M83 22v17" stroke="#d9f4ed" stroke-width="7" stroke-linecap="round"/>
+  <rect x="39" y="61" width="12" height="11" rx="3" fill="#9ccfc4"/><rect x="58" y="61" width="12" height="11" rx="3" fill="#9ccfc4"/><rect x="77" y="61" width="12" height="11" rx="3" fill="#9ccfc4"/>
+  <path d="M64 82c-7.5 0-13 5.2-13 12 0 8.6 13 19 13 19s13-10.4 13-19c0-6.8-5.5-12-13-12z" fill="#e6a84b"/>
+  <circle cx="64" cy="93" r="4" fill="#fff8e9"/>
+</svg>
